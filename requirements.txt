@@ -1,0 +1,4 @@
+# Este projeto usa apenas a biblioteca padrão do Python (sqlite3)
+# Nenhuma instalação adicional necessária!
+
+# Python >= 3.9 recomendado
